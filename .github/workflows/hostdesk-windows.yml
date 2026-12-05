@@ -94,6 +94,7 @@ jobs:
               "app-name": "HostDesk",
               "override-settings": {
                   "hide-powered-by-me": "Y",
+                  "allow-command-line-settings-when-settings-disabled": "Y",
                   "custom-rendezvous-server": server,
                   "key": key,
                   "relay-server": "",
