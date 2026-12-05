@@ -41,7 +41,7 @@ jobs:
       version: 1.5.3
 
   build-RustDeskTempTopMostWindow:
-    uses: ./.github/workflows/third-party-RustDeskTempTopMostWindow.yml
+    uses: ./.github/workflows/hostdesk-topmost.yml
     with:
       rustdesk-version: 1.5.3
       upload-artifact: true
