@@ -114,7 +114,7 @@ jobs:
                   "direct-server": "N",
                   "approve-mode": "password-click",
                   "allow-hide-cm": "N",
-                  "allow-remove-wallpaper": "Y",
+                  "allow-remove-wallpaper": "N",
                   "enable-remote-printer": "Y",
                   "enable-camera": "Y",
                   "enable-terminal": "Y",
